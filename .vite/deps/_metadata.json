@@ -1,0 +1,38 @@
+{
+  "hash": "ae46f0e1",
+  "configHash": "9e924ef9",
+  "lockfileHash": "5f88d252",
+  "browserHash": "429280de",
+  "optimized": {
+    "chart.js/auto": {
+      "src": "../../chart.js/auto/auto.js",
+      "file": "chart__js_auto.js",
+      "fileHash": "ea90adad",
+      "needsInterop": false
+    },
+    "firebase/app": {
+      "src": "../../firebase/app/dist/esm/index.esm.js",
+      "file": "firebase_app.js",
+      "fileHash": "edf82c8b",
+      "needsInterop": false
+    },
+    "firebase/auth": {
+      "src": "../../firebase/auth/dist/esm/index.esm.js",
+      "file": "firebase_auth.js",
+      "fileHash": "371693d3",
+      "needsInterop": false
+    },
+    "firebase/firestore": {
+      "src": "../../firebase/firestore/dist/esm/index.esm.js",
+      "file": "firebase_firestore.js",
+      "fileHash": "5670fc43",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "index.esm-DpkdXhsM": {
+      "file": "index.esm-DpkdXhsM.js",
+      "isDynamicEntry": false
+    }
+  }
+}
